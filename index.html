@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Zucchero Nascosto — laboratorio 3D di educazione alimentare</title>
+    <meta
+      name="description"
+      content="Quanto zucchero c'è davvero nelle bibite e negli snack? Esplora 9 prodotti in 3D e confronta i dati delle etichette."
+    />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2315171b'/%3E%3Cpath d='M16 6l9 5.2v9.6L16 26l-9-5.2v-9.6L16 6z' fill='none' stroke='%23f7f4ed' stroke-width='1.8'/%3E%3Cpath d='M7 11.2L16 16.5l9-5.3M16 16.5V26' fill='none' stroke='%23f7f4ed' stroke-width='1.8'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/zucchero-nascosto/assets/index-B_mh8Q--.js"></script>
+    <link rel="stylesheet" crossorigin href="/zucchero-nascosto/assets/index-CyvD-BFD.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="logo" href="#top" aria-label="Zucchero Nascosto, torna all'inizio">
+          <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M16 3 29 10.5v11L16 29 3 21.5v-11L16 3Z" fill="none" stroke="currentColor" stroke-width="1.8" />
+            <path d="M3 10.5 16 18l13-7.5M16 18v11" fill="none" stroke="currentColor" stroke-width="1.8" />
+          </svg>
+          <span class="logo__text">Zucchero<em>Nascosto</em></span>
+        </a>
+        <nav class="site-nav" aria-label="Navigazione principale">
+          <a href="#prodotti">Prodotti</a>
+          <a href="#confronto">Confronto</a>
+          <a href="#metodo">Metodo</a>
+          <a href="#crediti">Crediti</a>
+        </nav>
+        <button class="btn btn--ghost btn--small header-area" type="button" data-open-area>Area classe</button>
+        <a class="btn btn--primary btn--small header-cta" href="#prodotti">Apri il catalogo</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="wrap hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow"><span class="eyebrow__dot"></span>Laboratorio di educazione alimentare</p>
+            <h1 class="hero__title">Quanto zucchero c'è <em>davvero</em> in una lattina?</h1>
+            <p class="lead">
+              Nove prodotti di uso quotidiano, confezioni in 3D da ruotare e numeri presi dalle etichette.
+              Un modo concreto per imparare a leggere ciò che beviamo e mangiamo.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#prodotti">
+                Esplora i prodotti
+                <svg viewBox="0 0 20 20" aria-hidden="true" class="btn__icon"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="#metodo">Come leggere le etichette</a>
+            </div>
+            <ul class="hero__stats">
+              <li><strong>9</strong><span>prodotti analizzati</span></li>
+              <li><strong>9</strong><span>modelli 3D da esplorare</span></li>
+              <li><strong>4 g</strong><span>un cucchiaino di zucchero</span></li>
+            </ul>
+          </div>
+
+          <div class="hero__stage" aria-label="Modello 3D di una lattina di Coca-Cola, trascina per ruotare">
+            <div class="stage__glow" aria-hidden="true"></div>
+            <div class="stage__grid" aria-hidden="true"></div>
+            <span class="stage__chip">Modello 3D</span>
+            <div class="stage__badge">
+              <span>Coca-Cola · 330 ml</span>
+              <b>35 g di zuccheri</b>
+            </div>
+            <p class="stage__hint">Trascina per ruotare</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="prodotti">
+        <div class="wrap">
+          <div class="section__head">
+            <div>
+              <p class="eyebrow">Catalogo</p>
+              <h2 class="section__title">Bevande e snack sotto la lente</h2>
+              <p class="section__lead">Apri una scheda per ruotare la confezione e leggere i valori nutrizionali.</p>
+            </div>
+            <div class="filters" role="group" aria-label="Filtra i prodotti per categoria">
+              <button class="chip is-active" type="button" data-filter="tutti" aria-pressed="true">Tutti</button>
+              <button class="chip" type="button" data-filter="bibite" aria-pressed="false">Bevande</button>
+              <button class="chip" type="button" data-filter="snack" aria-pressed="false">Snack</button>
+            </div>
+          </div>
+          <div class="product-grid" id="product-grid"></div>
+        </div>
+      </section>
+
+      <section class="section section--dark" id="confronto">
+        <div class="wrap compare">
+          <div class="compare__copy">
+            <p class="eyebrow eyebrow--light">Confronto</p>
+            <h2 class="section__title">Zuccheri per confezione</h2>
+            <p class="section__lead section__lead--light">
+              Una lattina di cola contiene quasi tutto lo zucchero che l'OMS consiglia di non superare in un giorno intero.
+              La linea tratteggiata segna il limite indicativo di 25 g di zuccheri liberi per un adulto.
+            </p>
+            <div class="legend">
+              <span class="legend__item"><i class="legend__swatch"></i>Zuccheri totali (g)</span>
+              <span class="legend__item"><i class="legend__line"></i>Limite OMS · 25 g</span>
+            </div>
+          </div>
+          <div class="compare__chart" id="compare-chart"></div>
+        </div>
+      </section>
+
+      <section class="section" id="metodo">
+        <div class="wrap">
+          <div class="section__head">
+            <div>
+              <p class="eyebrow">Metodo</p>
+              <h2 class="section__title">Tre numeri da tenere a mente</h2>
+            </div>
+          </div>
+          <div class="facts-grid">
+            <article class="fact-card reveal">
+              <span class="fact-card__num">01</span>
+              <h3>Un cucchiaino pesa 4 grammi</h3>
+              <p>Tutti i valori della pagina sono convertiti in cucchiaini e zollette, così le etichette diventano facili da visualizzare.</p>
+            </article>
+            <article class="fact-card reveal">
+              <span class="fact-card__num">02</span>
+              <h3>25 g al giorno</h3>
+              <p>L'OMS raccomanda di mantenere gli zuccheri liberi sotto il 10% dell'energia giornaliera e, se possibile, sotto il 5%: circa 25 g per un adulto.</p>
+            </article>
+            <article class="fact-card reveal">
+              <span class="fact-card__num">03</span>
+              <h3>Guarda sempre la porzione</h3>
+              <p>Il valore per 100 g serve a confrontare due prodotti, quello per confezione dice cosa mangi o bevi davvero. Le due cose non coincidono quasi mai.</p>
+            </article>
+          </div>
+          <p class="source-note">
+            I valori sono indicativi e ricavati dalle etichette nutrizionali delle confezioni più diffuse in Italia:
+            possono variare in base a lotto, formulazione e formato. Materiale didattico, non sostituisce il parere di un professionista.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="crediti">
+        <div class="wrap credits">
+          <div class="credits__copy">
+            <p class="eyebrow">Crediti</p>
+            <h2 class="section__title">I modelli 3D e le fonti</h2>
+            <p class="section__lead">
+              Le confezioni sono modelli 3D pubblicati su Sketchfab con licenza
+              <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribuzione 4.0</a>:
+              l’unico modello CC BY-ND 4.0 è il biscotto Nutella, che quindi non è stato modificato.
+              Autori, titoli e schede originali sono elencati qui sotto: la licenza chiede di citare
+              l’autore e la licenza stessa. I modelli sono solo scalati, centrati e ruotati per la
+              visualizzazione; geometria e texture sono originali.
+            </p>
+            <p class="section__lead">
+              Nomi, marchi e grafiche appartengono ai rispettivi titolari: il sito non è affiliato alle
+              aziende e non vende i prodotti. L’uso è didattico, per mostrare dimensioni e formato reali
+              accanto ai dati nutrizionali.
+            </p>
+            <p class="credits__note">
+              Le schede sono pensate per la consultazione in classe: i modelli non sono scaricabili da questo sito.
+            </p>
+          </div>
+          <ul class="credits__list">
+            <li>
+              <span>Coca-Cola</span>
+              <small><a href="https://sketchfab.com/3d-models/coca-cola-soda-can-762794c155b84267a906c29507322734" target="_blank" rel="noopener">Coca Cola Soda Can</a> · sloth · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></small>
+            </li>
+            <li>
+              <span>Coca-Cola Zero</span>
+              <small><a href="https://sketchfab.com/3d-models/coke-zero-02605900d3ab4b26977b65f0ed0fad5e" target="_blank" rel="noopener">Coke Zero</a> · gguisthau4 · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></small>
+            </li>
+            <li>
+              <span>Pepsi</span>
+              <small><a href="https://sketchfab.com/3d-models/pepsi-can-76262ad4b5544dc9bec5d715001c8ded" target="_blank" rel="noopener">Pepsi Can</a> · Anthony Yanez · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></small>
+            </li>
+            <li>
+              <span>Sprite</span>
+              <small><a href="https://sketchfab.com/3d-models/sprite-soda--can-b2eaeacb96804b24a1407fc9b2677039" target="_blank" rel="noopener">Sprite Soda_ Can</a> · Kakak561924 · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></small>
+            </li>
+            <li>
+              <span>Monster Energy</span>
+              <small><a href="https://sketchfab.com/3d-models/monster-energy-drink-d9e8651b357e4b11909ae305024e1d37" target="_blank" rel="noopener">Monster Energy Drink</a> · dark-minaz · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></small>
+            </li>
+            <li>
+              <span>Red Bull</span>
+              <small><a href="https://sketchfab.com/3d-models/red-bull-energy-drink-can-2a29aa47ffd74b6395d07cd270db4735" target="_blank" rel="noopener">Red Bull Energy Drink Can</a> · martin_dalm · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></small>
+            </li>
+            <li>
+              <span>Patatine</span>
+              <small><a href="https://sketchfab.com/3d-models/potato-chips-5f14097bfcd64203ac7cf7707563aa72" target="_blank" rel="noopener">Potato chips</a> · markuseliassen · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></small>
+            </li>
+            <li>
+              <span>Hershey’s Milk Chocolate</span>
+              <small><a href="https://sketchfab.com/3d-models/hersheys-chocolate-bar-unwrapped-32e0201d12be42b3b15557f2f576ea3e" target="_blank" rel="noopener">Hershey’s Chocolate Bar Unwrapped</a> · Anthony Yanez · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></small>
+            </li>
+            <li>
+              <span>Nutella Biscuits</span>
+              <small><a href="https://sketchfab.com/3d-models/now-famous-nutella-biscuit-b51ee54c13d84a7a8a67a05c4d6d330c" target="_blank" rel="noopener">Now famous Nutella Biscuit</a> · Ronen · <a href="https://creativecommons.org/licenses/by-nd/4.0/" target="_blank" rel="noopener">CC BY-ND 4.0</a></small>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap site-footer__inner">
+        <div class="site-footer__brand">
+          <span class="logo__text">Zucchero<em>Nascosto</em></span>
+          <p>Progetto didattico di educazione alimentare · a.s. 2026/2027</p>
+        </div>
+        <div class="site-footer__meta">
+          <p>Modelli 3D da Sketchfab · CC BY 4.0, un modello CC BY-ND 4.0 · marchi dei rispettivi titolari</p>
+          <p>Dati indicativi tratti dalle etichette nutrizionali.</p>
+        </div>
+      </div>
+    </footer>
+
+    <dialog id="product-dialog" class="dialog">
+      <div class="dialog__panel">
+        <button class="dialog__close" type="button" data-close aria-label="Chiudi la scheda">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+        <div class="dialog__stage" data-stage>
+          <span class="stage__chip">Modello 3D</span>
+          <p class="dialog__hint">Trascina per ruotare</p>
+        </div>
+        <div class="dialog__info" data-info></div>
+      </div>
+    </dialog>
+
+    <dialog id="area-dialog" class="area">
+      <div class="area__panel">
+        <header class="area__head">
+          <div>
+            <p class="eyebrow">Area classe</p>
+            <h2 class="area__title">Modelli, moderazione e cartellone</h2>
+          </div>
+          <button class="dialog__close area__close" type="button" data-area-close aria-label="Chiudi l’area classe">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </button>
+        </header>
+        <div class="area__account" id="area-account"></div>
+        <div class="area__tabs" id="area-tabs" hidden></div>
+        <div class="area__view" id="area-view"></div>
+      </div>
+    </dialog>
+
+    <noscript>
+      <p style="padding: 24px">Attiva JavaScript per visualizzare i modelli 3D e i dati dei prodotti.</p>
+    </noscript>
+
+  </body>
+</html>
