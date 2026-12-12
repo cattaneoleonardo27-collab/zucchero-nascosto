@@ -29,3 +29,9 @@ fit3/**/oh_modules
 
 .DS_Store
 Thumbs.db
+
+# modelli 3D: stanno nel database (Supabase), non nel repo
+public/models/brand
+
+# app orologio Fit 3: fuori dal repo
+fit3
