@@ -1,0 +1,32 @@
+Modelli 3D / 3D models — Zucchero Nascosto
+=========================================
+
+Tutti i modelli provengono da Sketchfab e sono pubblicati con licenza
+Creative Commons Attribuzione 4.0 (CC BY 4.0), salvo il biscotto Nutella
+che è CC BY-ND 4.0. Autori e schede originali:
+
+| File                   | Modello (Sketchfab)                  | Autore           | Licenza    | Scheda |
+|------------------------|--------------------------------------|------------------|-----------|--------|
+| coca-cola.glb          | Coca Cola Soda Can                   | sloth            | CC BY 4.0 | https://sketchfab.com/3d-models/coca-cola-soda-can-762794c155b84267a906c29507322734 |
+| coca-cola-zero.glb     | Coke Zero                            | gguisthau4       | CC BY 4.0 | https://sketchfab.com/3d-models/coke-zero-02605900d3ab4b26977b65f0ed0fad5e |
+| pepsi.glb              | Pepsi Can                            | Anthony Yanez    | CC BY 4.0 | https://sketchfab.com/3d-models/pepsi-can-76262ad4b5544dc9bec5d715001c8ded |
+| sprite.glb             | Sprite Soda_ Can                     | Kakak561924      | CC BY 4.0 | https://sketchfab.com/3d-models/sprite-soda--can-b2eaeacb96804b24a1407fc9b2677039 |
+| monster.glb            | Monster Energy Drink                 | dark-minaz       | CC BY 4.0 | https://sketchfab.com/3d-models/monster-energy-drink-d9e8651b357e4b11909ae305024e1d37 |
+| red-bull.glb           | Red Bull Energy Drink Can            | martin_dalm      | CC BY 4.0 | https://sketchfab.com/3d-models/red-bull-energy-drink-can-2a29aa47ffd74b6395d07cd270db4735 |
+| patatine.glb           | Potato chips                         | markuseliassen   | CC BY 4.0 | https://sketchfab.com/3d-models/potato-chips-5f14097bfcd64203ac7cf7707563aa72 |
+| hersheys.glb           | Hershey's Chocolate Bar Unwrapped    | Anthony Yanez    | CC BY 4.0 | https://sketchfab.com/3d-models/hersheys-chocolate-bar-unwrapped-32e0201d12be42b3b15557f2f576ea3e |
+| nutella-biscuit.glb    | Now famous Nutella Biscuit           | Ronen            | CC BY-ND 4.0 | https://sketchfab.com/3d-models/now-famous-nutella-biscuit-b51ee54c13d84a7a8a67a05c4d6d330c |
+
+Licenze:
+- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+- CC BY-ND 4.0: https://creativecommons.org/licenses/by-nd/4.0/
+
+Modifiche apportate ai modelli:
+- scala uniforme, centratura nell'origine e rotazione per la visualizzazione;
+- nessuna modifica a geometria, UV o texture;
+- il modello CC BY-ND (Nutella Biscuit) è usato così com'è, senza modifiche.
+
+Nomi, marchi, loghi e grafiche delle confezioni appartengono ai rispettivi
+titolari. I modelli sono usati a scopo didattico; il sito non è affiliato
+alle aziende e non vende i prodotti. I file non sono offerti in download
+ai visitatori del sito.

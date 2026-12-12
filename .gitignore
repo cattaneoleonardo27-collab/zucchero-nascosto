@@ -1,0 +1,31 @@
+node_modules
+dist
+.env
+.env.local
+.logs
+*.log
+
+# strumenti locali (JDK, zip scaricati)
+.tools
+
+# modelli 3D originali scaricati (fuori dal sito)
+3dbello+
+
+# stato interno dell'ambiente
+.freebuff
+
+# build Android
+bevi/.gradle
+bevi/build
+bevi/app/build
+bevi/local.properties
+
+# build HarmonyOS / DevEco
+fit3/build
+fit3/entry/build
+fit3/.hvigor
+fit3/local.properties
+fit3/**/oh_modules
+
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+{
+  "name": "zucchero-nascosto",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Laboratorio digitale di educazione alimentare: bibite e snack in 3D, dati sugli zuccheri e modelli scaricabili.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}
